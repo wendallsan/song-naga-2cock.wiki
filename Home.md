@@ -72,4 +72,8 @@ Once it is built, there will be a .uf2 file in the pico-examples/build/blink dir
 
 To use the Serial Monitor, open it in VSC, set the Baud Rate to 57600, and hit the refresh button in the port selection menu, a COM port will appear.  Click the "Start Monitoring" button.  
 
+Next Steps:  
+
+Figure out i2c interface with MCP4725 DAC, figurer out envelope generator, figure out CV input stuff.  
+
 
