@@ -1,0 +1,75 @@
+# 2Cock will be ported to the Raspberry Pi Pico!  
+
+The project does not use DSP, and can be implemented on the less expensive Pico instead of the Daisy Seed.  
+
+How to use Pico:  
+
+Pico comes bundled with VSC, similar to the Arduino 2.0 IDE.  Search for the installer and install it, then launch it from the start menu via "Pico - Visual Studio Code".  
+
+Once launched, open the blink.c file in the blink folder.  Here it is for reference (this one is modified to enable USB serial monitor):  
+
+```
+/**
+ * Copyright (c) 2020 Raspberry Pi (Trading) Ltd.
+ *
+ * SPDX-License-Identifier: BSD-3-Clause
+ */
+
+#include <stdio.h>
+#include "pico/stdlib.h"
+
+int main()
+{
+#ifndef PICO_DEFAULT_LED_PIN
+#warning blink example requires a board with a regular LED
+#else
+    stdio_init_all();
+
+    const uint LED_PIN = PICO_DEFAULT_LED_PIN;
+    gpio_init(LED_PIN);
+    gpio_set_dir(LED_PIN, GPIO_OUT);
+    while (true)
+    {
+        gpio_put(LED_PIN, 1);
+        printf("ON\n");
+        sleep_ms(500);
+        gpio_put(LED_PIN, 0);
+        printf("OFF\n");
+        sleep_ms(2500);
+    }
+#endif
+}
+
+```  
+
+To enable the USB serial monitor (very handy!), you must also edit the CMakeListst.txt file in the same folder as the blink.c file.  This allows the stdio lib to use USB and not to use UART:  
+
+```
+add_executable(blink
+        blink.c
+        )
+
+# pull in common dependencies
+target_link_libraries(blink pico_stdlib)
+
+# create map/bin/hex file etc.
+pico_add_extra_outputs(blink)
+
+pico_enable_stdio_usb(blink 1)
+pico_enable_stdio_uart(blink 0)
+
+
+# add url via pico_set_program_url
+example_auto_set_url(blink)
+
+```  
+
+To build the project, go to the "Build" view and expand the blink project there, then click the "build" icon on the right of the sub-item in that folder: 
+
+![image](https://github.com/wendallsan/song-naga-2cock/assets/1865305/70f00d30-ae8d-407a-8188-c713e2257c88)
+  
+Once it is built, there will be a .uf2 file in the pico-examples/build/blink directory.  Mount the Pic by holding down the button on it while plugging it into the laptop, it will mount as a device.  Copy the .uf2 file onto the device, it will unmount automatically and begin running the program.  
+
+To use the Serial Monitor, open it in VSC, set the Baud Rate to 57600, and hit the refresh button in the port selection menu, a COM port will appear.  Click the "Start Monitoring" button.  
+
+
