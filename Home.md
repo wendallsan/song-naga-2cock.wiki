@@ -74,6 +74,8 @@ To use the Serial Monitor, open it in VSC, set the Baud Rate to 57600, and hit t
 
 Next Steps:  
 
-Figure out i2c interface with MCP4725 DAC, figurer out envelope generator, figure out CV input stuff.  
+- [i2c interface with MCP4725 DAC](https://github.com/gavinlyonsrepo/MCP4725_PICO)
+- [envelope generator](https://m0xpd.blogspot.com/2017/02/signal-processing-on-arduino.html)  
+- triggers, gates, and CV inputs 
 
 
