@@ -78,4 +78,18 @@ Next Steps:
 - [envelope generator](https://m0xpd.blogspot.com/2017/02/signal-processing-on-arduino.html)  
 - triggers, gates, and CV inputs 
 
+/// day 2  
+
+struggled with i2c stuff on the Pico, hopped IDE's from Pico VSC to Arduino 2.0, and generally got nowhere.  
+
+/// day 3  
+
+breakthrough with i2c got the MCP4725 working (the sine output demo is now functioning).  Moved project to a breadboard to connect controls.  discovered that the Pico only has 3 analog inputs, so we'll need to set up a mux, and maybe 2 for the final project.  breadboard version currently runs the DAC (sine wave demo) and has 3 pots connected to the 3 analog inputs (pins 31=ADC0, 32=ADC1, 34=ADC2), and a spst switch on pin 29.  
+
+Pico and I2C:  
+
+Pico's pins are fixed by default based on the function being used.  The `Wire` pins are 6=SDA and 7=SCL.  Pico has 2 i2c interfaces, Wire and Wire1.  
+
+
+
 
