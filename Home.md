@@ -92,7 +92,7 @@ Pico's pins are fixed by default based on the function being used.  The `Wire` p
 
 Spent some time in KiCAD schematic replacing the Daisy Seed with a Pico-- I think it's set up properly, but want to check about the '3V3_A/3V3_D' pins, as the Daisy seed has 2 3V3 pins and the Pico only has 1.  
 
-Next steps: set up a mux so I can handle more than 3 inputs, set up a second DAC and test chaining i2c devices to get 2 env outputs at once.  
+Next steps: [set up a mux](https://playground.arduino.cc/Learning/4051/) so I can handle more than 3 inputs, set up a second DAC and test chaining i2c devices to get 2 env outputs at once, implement envelope delay functionality for the 2nd envelope.    
 
 
 
