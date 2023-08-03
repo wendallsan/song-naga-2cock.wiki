@@ -90,6 +90,10 @@ Pico and I2C:
 
 Pico's pins are fixed by default based on the function being used.  The `Wire` pins are 6=SDA and 7=SCL.  Pico has 2 i2c interfaces, Wire and Wire1.  
 
+Spent some time in KiCAD schematic replacing the Daisy Seed with a Pico-- I think it's set up properly, but want to check about the '3V3_A/3V3_D' pins, as the Daisy seed has 2 3V3 pins and the Pico only has 1.  
+
+Next steps: set up a mux so I can handle more than 3 inputs, set up a second DAC and test chaining i2c devices to get 2 env outputs at once.  
+
 
 
 
