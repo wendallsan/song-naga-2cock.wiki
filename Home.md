@@ -94,6 +94,9 @@ Spent some time in KiCAD schematic replacing the Daisy Seed with a Pico-- I thin
 
 Next steps: [set up a mux](https://playground.arduino.cc/Learning/4051/) so I can handle more than 3 inputs, set up a second DAC and test chaining i2c devices to get 2 env outputs at once, implement envelope delay functionality for the 2nd envelope.    
 
+days 4 and 5 - battled the mux setup process, finally have it working.  Realized I need to add opamps to the circuit to step down +/-10V to 3.3V.  Here is how Mutable Instruments does it:  
+
+![image](https://github.com/wendallsan/song-naga-2cock/assets/1865305/482349f1-9778-4eaa-88ea-bbb9fbc8618d)
 
 
 
