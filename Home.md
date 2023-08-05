@@ -98,5 +98,9 @@ days 4 and 5 - battled the mux setup process, finally have it working.  Realized
 
 ![image](https://github.com/wendallsan/song-naga-2cock/assets/1865305/482349f1-9778-4eaa-88ea-bbb9fbc8618d)
 
+Scanning my schematics for this project, I see:  
 
+![image](https://github.com/wendallsan/song-naga-2cock/assets/1865305/e013f89c-819f-4b9e-b592-e48c8c72df5a)    
+![image](https://github.com/wendallsan/song-naga-2cock/assets/1865305/c839792f-afe5-4e67-8591-1cdfd8fad5e3)
+  
 
